@@ -1,0 +1,2 @@
+name,lat,lon,elev,fecha_inicio,fecha_fin,años,n_esperado,pm10_µg/m3_faltantes_%,pm25_µg/m3_faltantes_%,so2_µg/m3_faltantes_%,no2_µg/m3_faltantes_%,co_µg/m3_faltantes_%,cumple_5_años,cumple_10_faltantes,seleccionada
+LA OROYA,-11.52,-75.901,3728,2018-01-01,2024-04-01 12:00:00,6.247775496235455,54781,100.0,100.0,6.743213888026871,100.0,100.0,True,True,True

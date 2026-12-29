@@ -1,0 +1,2 @@
+name,lat,lon,elev,fecha_inicio,fecha_fin,años,n_esperado,t2m_C_faltantes_%,rh_%_faltantes_%,wspd_m/s_faltantes_%,wdir_deg_faltantes_%,cumple_5_años,cumple_10_faltantes,seleccionada
+LA OROYA,-11.52,-75.901,3728,2018-01-01,2024-04-01 12:00:00,6.247775496235455,54781,7.489823113853343,7.486172212993557,7.4879976634234495,7.544586626750151,True,True,True
